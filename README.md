@@ -1,10 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:004E64,100:00A8CC&height=180&section=header&text=Muzahidul%20Islam&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=CSE%20Student%20%7C%20Cybersecurity%20%26%20Software%20Development&descAlignY=58&descSize=15" width="100%" />
-</div>
+  <h1>Hi 👋, I'm Muzahidul Islam</h1>
+  <p><b>CSE Student | Cybersecurity & Software Development</b></p>
 
-<div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=00D8FF&center=true&vCenter=true&width=480&lines=Learning+%E2%80%A2+Building+%E2%80%A2+Securing;Cybersecurity+%26+Ethical+Hacking;Java+%26+Spring+Boot+Development;Computer+Networking+%26+Defense" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=00D8FF&center=true&vCenter=true&width=350&lines=Learning+%E2%80%A2+Building+%E2%80%A2+Securing;Cybersecurity+%26+Ethical+Hacking;Java+%26+Spring+Boot+Development;Computer+Networking+%26+Defense" alt="Typing SVG" />
   </a>
 </div>
 
