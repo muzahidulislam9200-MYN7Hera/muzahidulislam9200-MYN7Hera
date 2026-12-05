@@ -54,16 +54,18 @@
 
 | Project | Overview | Tech Stack |
 | :--- | :--- | :--- |
-| **CIMRAS** *(Cyber Incident Management & Risk Analysis System)* | Full-stack security platform with JWT auth, RBAC, automated risk scoring, suspicious login detection & SOC dashboard. | `Java 17` `Spring Boot` `MySQL` `JWT` `HTML/CSS/JS` |
+| **CIMRAS** *(Cyber Incident Management & Risk Analysis System)* | Full-stack SOC platform with RBAC, 2FA OTP, automated risk scoring, IP brute-force mitigation, Telegram alerts & analytics dashboard. | `Java 25` `Spring Boot` `Spring Security` `MySQL` `Bootstrap` `Chart.js` |
 | **Multi-Subnet Network Topology** | Enterprise-style multi-subnet router & switch configuration with isolated DHCP pools and end-to-end connectivity. | `Cisco Packet Tracer` `Networking` `DHCP` |
 | **Java OOP & Security Labs** | Object-oriented architecture implementations, custom exception handling, and runtime memory security analysis. | `Java` `Python` `Linux` |
 
 ---
 
-### 🔥 Contribution Streak
+### 📊 Activity & Streak Dashboard
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=muzahidulislam9200-MYN7Hera&theme=tokyonight&hide_border=true&ring=00D8FF&fire=00D8FF&currStreakLabel=00D8FF" alt="GitHub Streak" />
+  <br /><br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muzahidulislam9200-MYN7Hera&bg_color=0D1117&color=00D8FF&line=00D8FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 </div>
 
 ---
