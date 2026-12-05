@@ -1,7 +1,10 @@
 <div align="center">
-  <h1>🛡️ Muzahidul Islam</h1>
-  <p><b>CSE Student  |  Cybersecurity &amp; Software Development</b></p>
+  <img src="header.svg" width="100%" alt="Header Banner" />
+</div>
 
+<br />
+
+<div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=520&height=50&lines=Learning+%E2%80%A2+Building+%E2%80%A2+Securing;Cybersecurity+%26+Ethical+Hacking;Java+%26+Spring+Boot+Development;Computer+Networking+%26+Defense" alt="Typing SVG" />
   </a>
