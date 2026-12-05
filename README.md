@@ -1,9 +1,10 @@
 <div align="center">
-  <h1>Hi 👋, I'm Muzahidul Islam</h1>
-  <p><b>CSE Student | Cybersecurity & Software Development</b></p>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:190d2e,35:6d28d9,70:0284c7,100:00f5d4&height=200&section=header&text=Muzahidul%20Islam&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Student%20%7C%20Cybersecurity%20%26%20Software%20Development&descAlignY=62&descSize=16" width="100%" alt="Header Banner" />
+</div>
 
+<div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=00D8FF&center=true&vCenter=true&width=350&lines=Learning+%E2%80%A2+Building+%E2%80%A2+Securing;Cybersecurity+%26+Ethical+Hacking;Java+%26+Spring+Boot+Development;Computer+Networking+%26+Defense" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=00F5D4&center=true&vCenter=true&width=360&lines=Learning+%E2%80%A2+Building+%E2%80%A2+Securing;Cybersecurity+%26+Ethical+Hacking;Java+%26+Spring+Boot+Development;Computer+Networking+%26+Defense" alt="Typing SVG" />
   </a>
 </div>
 
@@ -11,7 +12,7 @@
   <a href="https://www.linkedin.com/in/muzahidul-islam-9886893bb" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=muzahidulislam9200-MYN7Hera&label=Profile%20Views&color=00A8CC&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=muzahidulislam9200-MYN7Hera&label=Profile%20Views&color=7C3AED&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -60,15 +61,16 @@
 
 ---
 
-### 🔥 Contribution Streak
+### 📊 Colorful Activity & Streak Dashboard
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=muzahidulislam9200-MYN7Hera&theme=tokyonight&hide_border=true&ring=00D8FF&fire=00D8FF&currStreakLabel=00D8FF" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=muzahidulislam9200-MYN7Hera&background=45,190d2e,4c1d95,0e7490&ring=00F5D4&fire=FF2A85&currStreakNum=FFFFFF&sideNums=00F5D4&currStreakLabel=00F5D4&sideLabels=E0E7FF&dates=C4B5FD&stroke=7C3AED&border=7C3AED&hide_border=false" alt="GitHub Streak" />
+  <br /><br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muzahidulislam9200-MYN7Hera&bg_color=190d2e&color=00f5d4&line=00d8ff&point=ff2a85&area=true&area_color=7c3aed&border_color=7c3aed&hide_border=false" width="100%" alt="Contribution Graph" />
 </div>
 
 ---
 
 <div align="center">
-  <h3>✨ Learn • Build • Secure • Repeat ✨</h3>
-  <p>Thanks for visiting my profile!</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,35:0284c7,70:6d28d9,100:190d2e&height=120&section=footer&text=Learn%20%E2%80%A2%20Build%20%E2%80%A2%20Secure%20%E2%80%A2%20Repeat&fontSize=18&fontColor=ffffff&fontAlignY=68" width="100%" alt="Footer Banner" />
 </div>
