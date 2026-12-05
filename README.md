@@ -72,6 +72,5 @@
 ---
 
 <div align="center">
-  <h3>✨ Learn • Build • Secure • Repeat ✨</h3>
-  <p>Thanks for visiting my profile!</p>
+  <img src="footer.svg" width="100%" alt="Footer Banner" />
 </div>
