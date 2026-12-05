@@ -60,12 +60,10 @@
 
 ---
 
-### 📊 Activity & Streak Dashboard
+### 🔥 Contribution Streak
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=muzahidulislam9200-MYN7Hera&theme=tokyonight&hide_border=true&ring=00D8FF&fire=00D8FF&currStreakLabel=00D8FF" alt="GitHub Streak" />
-  <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muzahidulislam9200-MYN7Hera&bg_color=0D1117&color=00D8FF&line=00D8FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 </div>
 
 ---
