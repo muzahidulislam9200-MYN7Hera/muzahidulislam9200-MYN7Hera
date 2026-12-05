@@ -1,12 +1,9 @@
 <div align="center">
-  <img src="header.svg" width="100%" alt="Header Banner" />
-</div>
+  <h1>🛡️ Muzahidul Islam</h1>
+  <p><b>CSE Student  |  Cybersecurity &amp; Software Development</b></p>
 
-<br />
-
-<div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=00F5D4&center=true&vCenter=true&width=360&lines=Learning+%E2%80%A2+Building+%E2%80%A2+Securing;Cybersecurity+%26+Ethical+Hacking;Java+%26+Spring+Boot+Development;Computer+Networking+%26+Defense" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=520&height=50&lines=Learning+%E2%80%A2+Building+%E2%80%A2+Securing;Cybersecurity+%26+Ethical+Hacking;Java+%26+Spring+Boot+Development;Computer+Networking+%26+Defense" alt="Typing SVG" />
   </a>
 </div>
 
@@ -67,8 +64,6 @@
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=muzahidulislam9200-MYN7Hera&background=45,190d2e,4c1d95,0e7490&ring=00F5D4&fire=FF2A85&currStreakNum=FFFFFF&sideNums=00F5D4&currStreakLabel=00F5D4&sideLabels=E0E7FF&dates=C4B5FD&stroke=7C3AED&border=7C3AED&hide_border=false" alt="GitHub Streak" />
-  <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muzahidulislam9200-MYN7Hera&bg_color=190d2e&color=00f5d4&line=00d8ff&point=ff2a85&area=true&area_color=7c3aed&border_color=7c3aed&hide_border=false" width="100%" alt="Contribution Graph" />
 </div>
 
 ---
