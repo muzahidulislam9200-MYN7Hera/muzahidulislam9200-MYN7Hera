@@ -1,6 +1,8 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:190d2e,35:6d28d9,70:0284c7,100:00f5d4&height=200&section=header&text=Muzahidul%20Islam&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Student%20%7C%20Cybersecurity%20%26%20Software%20Development&descAlignY=62&descSize=16" width="100%" alt="Header Banner" />
+  <img src="./header.svg" width="100%" alt="Header Banner" />
 </div>
+
+<br />
 
 <div align="center">
   <a href="https://git.io/typing-svg">
@@ -72,5 +74,6 @@
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,35:0284c7,70:6d28d9,100:190d2e&height=120&section=footer&text=Learn%20%E2%80%A2%20Build%20%E2%80%A2%20Secure%20%E2%80%A2%20Repeat&fontSize=18&fontColor=ffffff&fontAlignY=68" width="100%" alt="Footer Banner" />
+  <h3>✨ Learn • Build • Secure • Repeat ✨</h3>
+  <p>Thanks for visiting my profile!</p>
 </div>
