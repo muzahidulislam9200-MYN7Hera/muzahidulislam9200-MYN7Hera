@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./header.svg" width="100%" alt="Header Banner" />
+  <img src="header.svg" width="100%" alt="Header Banner" />
 </div>
 
 <br />
