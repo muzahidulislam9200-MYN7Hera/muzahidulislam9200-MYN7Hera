@@ -1,0 +1,62 @@
+<svg width="1200" height="150" viewBox="0 0 1200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="footerClip">
+      <rect x="2" y="2" width="1196" height="146" rx="16" />
+    </clipPath>
+
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488">
+        <animate attributeName="stop-color" values="#0D9488;#6D28D9;#0284C7;#0D9488" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#3B1678">
+        <animate attributeName="stop-color" values="#3B1678;#BE185D;#0369A1;#3B1678" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#14092A">
+        <animate attributeName="stop-color" values="#14092A;#1E1B4B;#311042;#14092A" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2A85" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.45" />
+    </linearGradient>
+
+    <linearGradient id="fBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2A85">
+        <animate attributeName="stop-color" values="#FF2A85;#00F5D4;#7C3AED;#FF2A85" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#00F5D4">
+        <animate attributeName="stop-color" values="#00F5D4;#7C3AED;#FF2A85;#00F5D4" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#7C3AED">
+        <animate attributeName="stop-color" values="#7C3AED;#FF2A85;#00F5D4;#7C3AED" dur="4s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="2" y="2" width="1196" height="146" rx="16" fill="url(#fBg)" />
+
+    <path d="M -200 45 C 120 95, 420 5, 760 55 C 1050 95, 1220 35, 1400 40 L 1400 0 L -200 0 Z" fill="url(#fWave)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -140 0; 0 0" dur="8s" repeatCount="indefinite" />
+    </path>
+
+    <circle cx="95" cy="105" r="4" fill="#FF2A85">
+      <animate attributeName="r" values="2.5;5.5;2.5" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1105" cy="105" r="4" fill="#00F5D4">
+      <animate attributeName="r" values="2.5;5.5;2.5" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="146" rx="16" stroke="url(#fBorder)" stroke-width="3" />
+
+  <text x="600" y="72" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="28" font-weight="700" letter-spacing="1.5">
+    Learn • Build • Secure • Repeat
+  </text>
+
+  <text x="600" y="108" text-anchor="middle" fill="#A5F3FC" font-family="sans-serif" font-size="17" font-weight="500" letter-spacing="0.8">
+    Thanks for visiting my profile!
+  </text>
+</svg>
